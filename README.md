@@ -100,15 +100,14 @@ Requires `rerun-sdk` (already listed in `requirements.txt`).
 If you find our work useful in your research, please consider citing our paper:
 
 ```bibtex
-@article{lee2026loramos,
-  title={LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning},
+@ARTICLE{11731486,
   author={Lee, Minjae and Bae, Jiho and Kim, Jongmin and Kim, Gun-Woo and Lee, Suwon},
-  journal={IEEE Robotics and Automation Letters},
+  journal={IEEE Robotics and Automation Letters}, 
+  title={LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning}, 
   year={2026},
-  publisher={IEEE},
-  issn={2377-3766},
-  doi={10.1109/LRA.2026.3742273},
-  url={https://ieeexplore.ieee.org/document/11731486},
-  note={Early Access}
-}
+  volume={11},
+  number={12},
+  pages={13789-13796},
+  keywords={Distance measurement;Modeling;LoRa;Laser radar;Robots;Object segmentation;Learning (artificial intelligence);Training;Object detection;segmentation and categorization;computer vision for transportation;deep learning for visual perception},
+  doi={10.1109/LRA.2026.3742273}}
 ```
